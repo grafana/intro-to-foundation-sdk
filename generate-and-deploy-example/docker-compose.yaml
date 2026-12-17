@@ -39,7 +39,7 @@ services:
       - ./config/loki/loki.yaml:/etc/loki/loki.yaml
 
   alloy:
-    image: grafana/alloy:v1.7.5
+    image: grafana/alloy:v1.23.0@sha256:b209f37fad4426ba7ce4bc9911a5b4db3d369502543558845c7d3699fd48fb74
     ports:
       - "12345:12345"
     command: run --server.http.listen-addr=0.0.0.0:12345 --storage.path=/var/lib/alloy/data /etc/alloy/alloy.alloy
